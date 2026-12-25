@@ -63,7 +63,7 @@
     "@eslint/config-inspector": "^3.5.0",
     "@types/eslint-plugin-tailwindcss": "^3.17.0",
     "@typescript/typescript6": "^6.0.2",
-    "bunchee": "^6.12.2",
+    "bunchee": "^7.0.0",
     "eslint": "^10.17.0"
   }
 }
